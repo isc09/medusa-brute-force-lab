@@ -1,0 +1,15 @@
+# Arquivos de sistema e editores
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+
+# Wordlists muito grandes (ex.: rockyou.txt)
+*.tar.gz
+*.zip
+rockyou.txt
+
+# Configurações locais e informações sensíveis
+.env
+.env.*
+*.log
